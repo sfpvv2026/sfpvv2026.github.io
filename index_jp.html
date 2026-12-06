@@ -20,6 +20,7 @@
     <link href="vendor/magnific-popup/magnific-popup.css" rel="stylesheet">
     <link href="css/creative.css" rel="stylesheet">
     <script defer src="program-navigation.js"></script>
+    <script defer src="participant-photos.js"></script>
 </head>
 
 <body id="page-top">
@@ -67,10 +68,33 @@
                 <h1 class="masthead-title-ja"><strong>第3回ソフトウェアフォールト予防・検証・妥当性確認に関する国際シンポジウム</strong></h1>
                 <br>
                 <p><strong>2026年11月30日～12月1日 — 日本・愛媛県松山市</strong></p>
+                <a class="btn btn-dark px-4 py-2 js-scroll-trigger" href="#photos">会議写真</a>
             </div>
         </div>
     </div>
 </header>
+
+<section id="photos" class="bg-light" aria-labelledby="photos-heading" style="scroll-margin-top: 5rem;">
+    <div class="container text-center">
+        <h2 id="photos-heading" class="section-heading">会議写真</h2>
+        <form id="photo-form" class="mx-auto" hidden>
+            <p>参加者にご案内した論文集と同じパスワードを入力してください。</p>
+            <label for="photo-password">参加者用パスワード</label>
+            <div class="form-inline justify-content-center">
+                <input id="photo-password" class="form-control m-1" type="password" autocomplete="off" required>
+                <button class="btn btn-dark px-3 m-1" type="submit">写真を見る</button>
+            </div>
+        </form>
+        <noscript>写真のリンクを表示するには、JavaScriptを有効にしてください。</noscript>
+        <p id="photo-status" class="mb-0" role="status" data-error="パスワードが違います。もう一度入力してください。" data-unsupported="HTTPSとWeb Cryptoに対応したブラウザーでこのページを開いてください。"></p>
+        <div id="photo-albums" hidden>
+            <p>各リンク先の広島大学のファイル共有ページから、ZIPファイルをダウンロードできます。</p>
+            <a class="btn btn-dark m-1 px-3" target="_blank" rel="noopener noreferrer">写真セット 1 · ZIP (404 MiB)</a>
+            <a class="btn btn-dark m-1 px-3" target="_blank" rel="noopener noreferrer">写真セット 2 · ZIP (201 MiB)</a>
+        </div>
+    </div>
+</section>
+
 
 <section class="bg-primary" id="home">
     <div class="container">

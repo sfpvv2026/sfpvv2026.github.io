@@ -30,6 +30,7 @@
     <link href="css/creative.css" rel="stylesheet">
 
     <script defer src="program-navigation.js"></script>
+    <script defer src="participant-photos.js"></script>
 </head>
 
 <body id="page-top">
@@ -157,10 +158,33 @@
                 </h1>
                 <br>
                 <p><strong>30 November ~ 1 December 2026 - Matsuyama, Ehime, Japan </strong></p>
+                <a class="btn btn-dark px-4 py-2 js-scroll-trigger" href="#photos">Conference photos</a>
             </div>
         </div>
     </div>
 </header>
+
+<section id="photos" class="bg-light" aria-labelledby="photos-heading" style="scroll-margin-top: 5rem;">
+    <div class="container text-center">
+        <h2 id="photos-heading" class="section-heading">Conference photos</h2>
+        <form id="photo-form" class="mx-auto" hidden>
+            <p>Enter the same password you used for the conference papers.</p>
+            <label for="photo-password">Participant password</label>
+            <div class="form-inline justify-content-center">
+                <input id="photo-password" class="form-control m-1" type="password" autocomplete="off" required>
+                <button class="btn btn-dark px-3 m-1" type="submit">View photos</button>
+            </div>
+        </form>
+        <noscript>Enable JavaScript to unlock the photo links.</noscript>
+        <p id="photo-status" class="mb-0" role="status" data-error="Incorrect password. Please try again." data-unsupported="Open this page over HTTPS in a browser that supports Web Crypto."></p>
+        <div id="photo-albums" hidden>
+            <p>Download each ZIP file from its Hiroshima University file-sharing page.</p>
+            <a class="btn btn-dark m-1 px-3" target="_blank" rel="noopener noreferrer">Photo set 1 · ZIP (404 MiB)</a>
+            <a class="btn btn-dark m-1 px-3" target="_blank" rel="noopener noreferrer">Photo set 2 · ZIP (201 MiB)</a>
+        </div>
+    </div>
+</section>
+
 <section class="bg-primary" id="home">
     <div class="container">
         <div class="row">
