@@ -28,6 +28,7 @@
 
     <!-- Custom styles for this template -->
     <link href="css/creative.css" rel="stylesheet">
+    <link href="award-results.css" rel="stylesheet">
 
     <script defer src="program-navigation.js"></script>
     <script defer src="participant-photos.js"></script>
@@ -158,7 +159,10 @@
                 </h1>
                 <br>
                 <p><strong>30 November ~ 1 December 2026 - Matsuyama, Ehime, Japan </strong></p>
-                <a class="btn btn-dark px-4 py-2 js-scroll-trigger" href="#photos">Conference photos</a>
+                <div class="symposium-links">
+                    <a class="btn btn-light px-4 py-2 js-scroll-trigger" href="#awards">Award winners</a>
+                    <a class="btn btn-dark px-4 py-2 js-scroll-trigger" href="#photos">Conference photos</a>
+                </div>
             </div>
         </div>
     </div>
@@ -925,21 +929,26 @@ International Conference on Artificial Intelligence Testing (AITest 2026).</p>
     </div>
 </section>
 
-<section class="bg-primary" id="awards">
+<section class="awards-results" id="awards" aria-labelledby="awards-heading">
     <div class="container">
-        <div class="row">
-            <div class="col-lg-12 mx-auto text-center">
-                <p class="award-kicker mb-2">SFPVV 2026 Awards</p>
-                <h2 class="section-heading text-white">MDPI Software Best Paper Award and Best Presentation Award</h2>
-                <div class="award-copy text-white text-left mt-4">
-                    <p>At SFPVV 2026, we plan to present a Best Paper Award and a Best Presentation Award, sponsored by MDPI Software.</p>
-                    <p>The <strong>Best Paper Award</strong> will recognize the technical quality and research contribution of a paper and will be selected from all regular papers accepted for the symposium. The <strong>Best Presentation Award</strong> will focus on the quality of the presentation itself—including its clarity, organization, effectiveness in communicating research ideas, and the presenter's interaction with the audience during the Q&amp;A session—and will be selected from both regular papers and presentation papers.</p>
-                    <p>The <strong>MDPI Best Paper Award</strong> and the <strong>Best Presentation Award</strong> will each carry a cash prize of <strong>JPY 50,000</strong>.</p>
-                    <p>The Organizing Committee will select the winners of the Best Paper Award and the Best Presentation Award. The results will be announced during the Closing Session and posted on the symposium website. Each winner will receive a cash award.</p>
-                    <p class="mb-0">We hope these awards will encourage authors to submit high-quality papers and presenters to deliver outstanding presentations, fostering greater interaction and discussion among all symposium participants.</p>
-                </div>
+        <h2 id="awards-heading">SFPVV 2026 Award Winners</h2>
+        <article class="award-result">
+            <h3>Best Paper Award</h3>
+            <div lang="en">
+                <p class="award-title">Exploiting Discrete Structures for Constrained Adversarial Attacks on Tree Ensembles</p>
+                <p class="award-authors">Takumi Kubo, Takahisa Toda and Hisashi Koga</p>
+                <p class="award-affiliation" lang="en">Graduate School of Informatics and Engineering, University of Electro-Communications, Japan</p>
             </div>
-        </div>
+        </article>
+        <article class="award-result">
+            <h3>Best Presentation Award</h3>
+            <div lang="en">
+                <p class="award-title">An Automated Approach to Lemma Discovery in the OTS/CafeOBJ Method</p>
+                <p class="award-authors">Phuong Thu Nguyen, Canh Minh Do and Kazuhiro Ogata</p>
+                <p class="award-affiliation" lang="en">Japan Advanced Institute of Science and Technology (JAIST), Japan</p>
+            </div>
+        </article>
+        <p class="award-sponsor">Sponsored by MDPI Software</p>
     </div>
 </section>
 

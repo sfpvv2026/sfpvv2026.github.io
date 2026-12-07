@@ -19,6 +19,7 @@
     <link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic,900,900italic" rel="stylesheet" type="text/css">
     <link href="vendor/magnific-popup/magnific-popup.css" rel="stylesheet">
     <link href="css/creative.css" rel="stylesheet">
+    <link href="award-results.css" rel="stylesheet">
     <script defer src="program-navigation.js"></script>
     <script defer src="participant-photos.js"></script>
 </head>
@@ -68,7 +69,10 @@
                 <h1 class="masthead-title-ja"><strong>第3回ソフトウェアフォールト予防・検証・妥当性確認に関する国際シンポジウム</strong></h1>
                 <br>
                 <p><strong>2026年11月30日～12月1日 — 日本・愛媛県松山市</strong></p>
-                <a class="btn btn-dark px-4 py-2 js-scroll-trigger" href="#photos">会議写真</a>
+                <div class="symposium-links">
+                    <a class="btn btn-light px-4 py-2 js-scroll-trigger" href="#awards">受賞結果</a>
+                    <a class="btn btn-dark px-4 py-2 js-scroll-trigger" href="#photos">会議写真</a>
+                </div>
             </div>
         </div>
     </div>
@@ -376,21 +380,26 @@
     </div>
 </section>
 
-<section class="bg-primary" id="awards">
+<section class="awards-results" id="awards" aria-labelledby="awards-heading">
     <div class="container">
-        <div class="row">
-            <div class="col-lg-12 mx-auto text-center">
-                <p class="award-kicker mb-2">SFPVV 2026 各賞</p>
-                <h2 class="section-heading text-white">MDPI Software 最優秀論文賞・最優秀発表賞</h2>
-                <div class="award-copy text-white text-left mt-4">
-                    <p>SFPVV 2026では、MDPI Softwareの協賛により、最優秀論文賞（Best Paper Award）および最優秀発表賞（Best Presentation Award）を授与する予定です。</p>
-                    <p>最優秀論文賞は、論文の技術的品質と研究上の貢献を評価するもので、本シンポジウムに採択されたすべてのレギュラー論文の中から選考されます。一方、最優秀発表賞は、発表の明確さ、構成、研究内容を伝えるうえでの有効性、ならびに質疑応答における発表者と聴衆とのやり取りを含む、発表そのものの質を評価するもので、レギュラー論文およびプレゼンテーション論文の両部門から選考されます。</p>
-                    <p>MDPI Softwareより、両賞の賞金として総額<strong>500 CHF（10万円相当）</strong>が提供される予定です。最優秀論文賞と最優秀発表賞への具体的な配分は、後日決定し発表します。</p>
-                    <p>実行委員会がそれぞれの受賞者を選考し、結果はクロージングセッションで発表するとともに、本シンポジウムのウェブサイトに掲載します。各受賞者には賞金が授与されます。</p>
-                    <p class="mb-0">これらの賞が、著者による質の高い論文投稿と、発表者による優れたプレゼンテーションを促す契機となることを期待しています。また、すべての参加者間の交流と議論が一層活発になることを願っています。</p>
-                </div>
+        <h2 id="awards-heading">SFPVV 2026 受賞結果</h2>
+        <article class="award-result">
+            <h3>最優秀論文賞</h3>
+            <div lang="en">
+                <p class="award-title">Exploiting Discrete Structures for Constrained Adversarial Attacks on Tree Ensembles</p>
+                <p class="award-authors">Takumi Kubo, Takahisa Toda and Hisashi Koga</p>
+                <p class="award-affiliation" lang="ja">電気通信大学 大学院情報理工学研究科</p>
             </div>
-        </div>
+        </article>
+        <article class="award-result">
+            <h3>最優秀発表賞</h3>
+            <div lang="en">
+                <p class="award-title">An Automated Approach to Lemma Discovery in the OTS/CafeOBJ Method</p>
+                <p class="award-authors">Phuong Thu Nguyen, Canh Minh Do and Kazuhiro Ogata</p>
+                <p class="award-affiliation" lang="ja">北陸先端科学技術大学院大学（JAIST）</p>
+            </div>
+        </article>
+        <p class="award-sponsor">協賛　MDPI Software</p>
     </div>
 </section>
 
