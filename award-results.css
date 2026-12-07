@@ -28,9 +28,10 @@
 .award-result {
     border-top: 1px solid #c8d2d9;
     display: grid;
-    gap: 0.55rem 1.8rem;
-    grid-template-columns: 12rem minmax(0, 1fr);
-    padding: 1.55rem 0;
+    align-items: center;
+    gap: 1.25rem clamp(2rem, 5vw, 4rem);
+    grid-template-columns: minmax(0, 1fr) clamp(10rem, 19vw, 13.5rem);
+    padding: 1.75rem 0;
 }
 
 .award-result:first-of-type {
@@ -42,8 +43,7 @@
     font-size: 1.02rem;
     font-weight: 700;
     line-height: 1.5;
-    margin: 0;
-    padding-top: 0.2rem;
+    margin: 0 0 0.65rem;
 }
 
 .award-title {
@@ -74,7 +74,24 @@
     padding-top: 1rem;
 }
 
-@media (max-width: 740px) {
+.award-photo {
+    display: block;
+    border-radius: 0.3rem;
+}
+
+.award-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: inherit;
+}
+
+.award-photo:focus-visible {
+    outline: 3px solid #465c73;
+    outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
     .award-result { grid-template-columns: 1fr; }
-    .award-result h3 { padding-top: 0; }
+    .award-photo { width: min(100%, 15rem); justify-self: center; }
 }
